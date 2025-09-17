@@ -1,0 +1,16 @@
+.scooty-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.scooty-item {
+  text-align: center;
+  width: 250px;
+}
+
+.scooty-item img {
+  width: 100%;
+  border-radius: 10px;
+}
